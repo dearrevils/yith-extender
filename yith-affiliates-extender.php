@@ -1,12 +1,12 @@
 <?php
 /**
  * Plugin Name: YITH WooCommerce Affiliates Extender
- * Plugin URI: https://yourwebsite.com
+ * Plugin URI: https://wa.me/8801625966289
  * Description: Extends the YITH WooCommerce Affiliates plugin with custom payment gateways and email templates.
  * Version: 1.1.0
- * Author: Your Name
- * Author URI: https://yourwebsite.com
- * License: GPLv2 or later
+ * Author: Akash sarder
+ * Author URI: https://wa.me/8801625966289
+ * License: GPLv2
  * Text Domain: yith-affiliates-extender
  */
 
